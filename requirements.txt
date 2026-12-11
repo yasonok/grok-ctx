@@ -1,0 +1,5 @@
+# Runtime dependencies: none, the package uses the Python standard library.
+# pytest is needed to run the test suite, ruff to run the lint step.
+# CI installs both from this file so it matches the local setup.
+pytest>=8.0
+ruff>=0.6
